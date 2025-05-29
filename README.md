@@ -24,7 +24,7 @@
 <a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
 <h3 align="left">Connect with me:</h3>
 <p align="left">
- <a href="https://instagram.com/mc.jackim_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="jackim00_" height="30" width="40" /></a>
+ <a href="https://instagram.com/jackim00_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="jackim00_" height="30" width="40" /></a>
 <a href="https://fb.com/mc jackim" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="mc jackim" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/jackson kimanzi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="jackson kimanzi" height="30" width="50" /></a>
 <a href="https://www.youtube.com/c/mc jackim" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="mc jackim" height="40" width="40" /></a> 
